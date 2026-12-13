@@ -90,7 +90,9 @@ Antes de escrever o código, o projeto foi planejado em três etapas no Figma:
 2. **Wireframe:** estrutura da página em baixa fidelidade, montada sobre o grid de 12 colunas.
 3. **Protótipo de Alta Fidelidade:** o layout final, usado como referência para a implementação.
 
-![Wireframe](./docs/wireframe.png)
+| Style Guide | Wireframe |
+| :---: | :---: |
+| ![Style Guide](./docs/style-guide.png) | ![Wireframe](./docs/wireframe.png) |
 
 ---
 
