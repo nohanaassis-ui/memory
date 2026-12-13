@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Nohana" />
+    <meta
+      name="description"
+      content="Memory Restaurante - Alta gastronomia inspirada na música clássica, desenvolvida no curso de LIMA do SENAI."
+    />
+    <meta name="keywords" content="HTML, CSS, Restaurante, Gastronomia, Música" />
+    <title>Memory</title>
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ----------- Cabeçalho ----------- -->
+    <header>
+      <!-- Grupo 1 -->
+      <a href="#inicio" class="logo">Memory</a>
+
+      <!-- Grupo 2 -->
+      <nav>
+        <ul class="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Grupo 3 -->
+      <nav>
+        <a href="#reservas" class="btnReserve">Reservar mesa</a>
+      </nav>
+    </header>
+
+    <!-- ----------- MAIN ----------- -->
+    <main id="inicio">
+      <div class="main-container">
+        <div class="main-content">
+          <span class="gold-line"></span>
+          <h1>Cada prato, uma <span class="text-highlight">melodia</span> para lembrar.</h1>
+          <p>
+            Uma experiência gastronômica onde sabor e música se encontram,
+            criada para transformar cada refeição em memória.
+          </p>
+          <nav>
+            <a href="#cardapio" class="btnPrimary">Ver cardápio &rarr;</a>
+          </nav>
+        </div>
+
+        <img
+          src="./src/assets/imagens/violino.png"
+          alt="Ilustração de violino e notas musicais"
+          class="main-illustration"
+        />
+      </div>
+    </main>
+
+    <!-- ----------- SECTION SOBRE ----------- -->
+    <section id="sobre" class="section-about">
+      <div class="about-container">
+        <div class="about-image">
+          <img
+            src="./src/assets/imagens/salao.jpeg"
+            alt="Salão do restaurante Memory"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-content">
+          <h2>Onde a música encontra o sabor</h2>
+          <span class="gold-line"></span>
+          <p>
+            No Memory, cada noite é regida como um recital particular. Sob luz
+            baixa e acústica acolhedora, nossa cozinha autoral traduz o ritmo e a
+            sensibilidade da música clássica em pratos de precisão, aromas
+            profundos e memórias duradouras.
+          </p>
+
+          <ul class="about-features">
+            <li>
+              <img src="./src/assets/imagens/Icon.folha.png" alt="Ícone folha" loading="lazy" />
+              <span>Ingredientes frescos</span>
+            </li>
+            <li>
+              <img src="./src/assets/imagens/icon.nota.png" alt="Ícone nota musical" loading="lazy" />
+              <span>Ambiente intimista</span>
+            </li>
+            <li>
+              <img src="./src/assets/imagens/icon.menu.png" alt="Ícone talheres" loading="lazy" />
+              <span>Menu autoral</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------- SECTION CARDÁPIO ----------- -->
+    <section id="cardapio" class="section-menu">
+      <div class="menu-content">
+        <h2>Nossos Destaques</h2>
+        <span class="gold-line"></span>
+        <span>Um menu em três movimentos</span>
+      </div>
+
+      <div class="menu-container-cards">
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/risoto.jpeg"
+            alt="Sonata de Risoto"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>1º MOVIMENTO · ENTRADA</span>
+            <h3>Sonata de Risoto</h3>
+            <p>
+              Risoto cremoso de cogumelos frescos, finalizado com lâminas de
+              parmesão e ervas aromáticas
+            </p>
+            <div class="dish-details">
+              <span>Abertura</span>
+              <span class="dish-price">R$ 78</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/salmao.jpeg"
+            alt="Allegro de Salmão"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>2º MOVIMENTO · PRINCIPAL</span>
+            <h3>Allegro de Salmão</h3>
+            <p>
+              Salmão grelhado com aspargos frescos, limão-siciliano e
+              microfolhas.
+            </p>
+            <div class="dish-details">
+              <span>Prato principal</span>
+              <span class="dish-price">R$ 92</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/petigato.jpeg"
+            alt="Noturno de Chocolate"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>3º MOVIMENTO · SOBREMESA</span>
+            <h3>Noturno de Chocolate</h3>
+            <p>
+              Petit gâteau de chocolate amargo com frutas vermelhas e sorvete de
+              baunilha.
+            </p>
+            <div class="dish-details">
+              <span>Encerramento</span>
+              <span class="dish-price">R$ 38</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/burrata.jpeg"
+            alt="Prelúdio de Burrata"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>1º MOVIMENTO · ENTRADA</span>
+            <h3>Prelúdio de Burrata</h3>
+            <p>
+              Burrata cremosa com tomates confitados, pesto de manjericão e
+              torrada rústica.
+            </p>
+            <div class="dish-details">
+              <span>Abertura</span>
+              <span class="dish-price">R$ 46</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/file.jpeg"
+            alt="Concerto de Filé"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>2º MOVIMENTO · PRINCIPAL</span>
+            <h3>Concerto de Filé</h3>
+            <p>
+              Filé mignon ao molho de vinho tinto, com batatas rústicas e
+              legumes grelhados.
+            </p>
+            <div class="dish-details">
+              <span>Prato principal</span>
+              <span class="dish-price">R$ 98</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/vermelhas.jpeg"
+            alt="Crescendo Vermelho"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>3º MOVIMENTO · SOBREMESA</span>
+            <h3>Crescendo Vermelho</h3>
+            <p>
+              Cheesecake cremoso com calda de frutas vermelhas e folhas de
+              hortelã.
+            </p>
+            <div class="dish-details">
+              <span>Encerramento</span>
+              <span class="dish-price">R$ 36</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------- SECTION RESERVAS ----------- -->
+    <section id="reservas" class="section-reservation">
+      <div class="reservation-container">
+        <div class="reservation-content">
+          <span>RESERVAS</span>
+          <h2>Reserve sua mesa</h2>
+          <p>
+            Garanta uma noite de sabor e música. Reserve com antecedência e viva
+            uma experiência inesquecível no Memory.
+          </p>
+
+          <div class="live-music">
+            <h3>NOITES DE MÚSICA AO VIVO</h3>
+            <ul>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span><strong>Quinta</strong> · Quarteto de cordas</span>
+              </li>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span><strong>Sexta</strong> · Piano e jazz</span>
+              </li>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span><strong>Sábado</strong> · Violino solo</span>
+              </li>
+            </ul>
+          </div>
+
+          <span class="reservation-note">
+            Reservas confirmadas por e-mail. Tolerância de 15 minutos. Para
+            grupos acima de 8 pessoas, fale conosco.
+          </span>
+        </div>
+
+        <form class="reservation-form">
+          <div class="form-field">
+            <label for="nome">NOME COMPLETO</label>
+            <input type="text" id="nome" placeholder="Seu nome completo" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">E-MAIL</label>
+              <input type="email" id="email" placeholder="voce@exemplo.com.br" required />
+            </div>
+            <div class="form-field">
+              <label for="telefone">TELEFONE</label>
+              <input type="tel" id="telefone" placeholder="(11) 99999-9999" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="data">DATA</label>
+              <input type="date" id="data" required />
+            </div>
+            <div class="form-field">
+              <label for="horario">HORÁRIO</label>
+              <select id="horario">
+                <option value="18:30">18:30</option>
+                <option value="19:30">19:30</option>
+                <option value="20:30">20:30</option>
+                <option value="21:30">21:30</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="pessoas">NÚMERO DE PESSOAS</label>
+              <select id="pessoas">
+                <option value="2">2 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="6">6 pessoas</option>
+                <option value="8">8 pessoas</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="observacoes">OBSERVAÇÕES</label>
+            <input
+              type="text"
+              id="observacoes"
+              placeholder="Restrições alimentares, ocasiões especiais ou preferência de mesa..."
+            />
+          </div>
+
+          <button type="submit" class="btnSubmit">Confirmar reserva</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ----------- FOOTER ----------- -->
+    <footer id="contato">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <span class="logo">Memory</span>
+          <p>Alta gastronomia inspirada na música clássica.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Navegue</h2>
+          <nav>
+            <ul class="footer-navigation-itens">
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#cardapio">Cardápio</a></li>
+              <li><a href="#reservas">Reservas</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Contato & Horários</h2>
+          <ul class="footer-navigation-itens">
+            <li>Rua das Melodias, 123 – São Paulo, SP</li>
+            <li>(11) 4000-1234</li>
+            <li>contato@memoryrestaurante.com.br</li>
+            <li class="text-highlight">Ter a Dom, 18h às 23h</li>
+          </ul>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Redes Sociais</h2>
+          <div class="footer-socials">
+            <a href="">
+              <img src="./src/assets/imagens/icon.insta.png" alt="Instagram" />
+            </a>
+            <a href="">
+              <img src="./src/assets/imagens/icon.face.png" alt="Facebook" />
+            </a>
+            <a href="">
+              <img src="./src/assets/imagens/icon.message.png" alt="WhatsApp" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Memory Restaurante. Todos os direitos reservados.</span>
+        <span>Desenvolvido por Nohana</span>
+        <a href="#inicio">Voltar ao topo &uarr;</a>
+      </div>
+    </footer>
+  </body>
+</html>
