@@ -84,15 +84,28 @@ O clima visual foi pensado para lembrar uma casa de concerto: fundo preto, detal
 
 ## Planejamento no Figma
 
-Antes de escrever o código, o projeto foi planejado em três etapas no Figma:
+Antes de escrever o código, o projeto foi planejado em quatro etapas no Figma:
 
-1. **Style Guide:** cores, tipografia, componentes e espaçamentos, que deram origem às variáveis do `global.css`.
-2. **Wireframe:** estrutura da página em baixa fidelidade, montada sobre o grid de 12 colunas.
-3. **Protótipo de Alta Fidelidade:** o layout final, usado como referência para a implementação.
+1. **Brainstorm:** pesquisa de referências visuais de restaurantes de alta gastronomia, para definir o clima, as cores e o estilo do projeto.
+2. **Style Guide:** cores, tipografia, componentes e espaçamentos, que deram origem às variáveis do `global.css`.
+3. **Wireframe:** estrutura da página em baixa fidelidade, montada sobre o grid de 12 colunas.
+4. **Protótipo de Alta Fidelidade:** o layout final, usado como referência para a implementação.
 
-| Style Guide | Wireframe |
+### Brainstorm
+
+![Brainstorm](./docs/brainstorm.png)
+
+> Imagens de referência de sites de terceiros, usadas apenas como inspiração visual durante a pesquisa.
+
+### Style Guide
+
+![Style Guide](./docs/style-guide.png)
+
+### Wireframe e Protótipo de Alta Fidelidade
+
+| Wireframe | Protótipo de Alta Fidelidade |
 | :---: | :---: |
-| ![Style Guide](./docs/style-guide.png) | ![Wireframe](./docs/wireframe.png) |
+| ![Wireframe](./docs/wireframe.png) | ![Protótipo de Alta Fidelidade](./docs/prototipo.png) |
 
 ---
 
