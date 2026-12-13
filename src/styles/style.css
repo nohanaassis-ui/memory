@@ -29,15 +29,27 @@ header{
     font-family: var(--font-body);
     font-size: 12px;
     letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.menu li a:hover{
+    color: var(--color-gold-500);
 }
 
 .btnReserve{
     color: var(--color-white-100);
     border: 1px solid var(--color-gray-500);
-    font-family: var(--font-body);
-    padding: 10px 25px;
+    font-family: var(--font-title);
+    padding: 10px 26px;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.btnReserve:hover{
+    border-color: var(--color-gold-500);
+    color: var(--color-gold-500);
 }
 
 /* ------------- MAIN ------------- */
@@ -95,10 +107,17 @@ main p{
     color: var(--color-gold-500);
     border: 1px solid var(--color-gold-500);
     text-decoration: none;
-    font-family: var(--font-body);
-    font-size: 14px;
-    padding: 12px 30px;
+    font-family: var(--font-title);
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    padding: 12px 32px;
     margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btnPrimary:hover{
+    background-color: var(--color-gold-500);
+    color: var(--color-black-900);
 }
 
 .main-illustration{
@@ -416,6 +435,7 @@ main p{
     font-family: var(--font-body);
     font-size: 14px;
     outline: none;
+    color-scheme: dark;
 }
 
 .form-field select option{
@@ -423,15 +443,48 @@ main p{
     color: var(--color-white-100);
 }
 
+.input-date-wrapper{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-date-wrapper input{
+    width: 100%;
+}
+
+.input-date-wrapper input::-webkit-calendar-picker-indicator{
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.input-date-wrapper img{
+    position: absolute;
+    right: 0;
+    width: 16px;
+    pointer-events: none;
+}
+
 .btnSubmit{
     background-color: var(--color-gold-500);
     color: var(--color-black-900);
-    font-family: var(--font-body);
-    font-size: 14px;
+    font-family: var(--font-title);
+    font-size: 18px;
     font-weight: 500;
+    letter-spacing: 0.5px;
     padding: 15px;
     cursor: pointer;
     margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btnSubmit:hover{
+    opacity: 0.9;
 }
 
 /* ------------- FOOTER ------------- */
