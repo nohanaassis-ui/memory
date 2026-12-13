@@ -51,7 +51,6 @@ Este projeto foi desenvolvido como atividade acadêmica com o objetivo de **cons
 
 ## Preview
 
-> Substitua os caminhos abaixo pelos prints do seu projeto (por exemplo, dentro de uma pasta `docs/`).
 
 | Hero | Cardápio |
 | :---: | :---: |
