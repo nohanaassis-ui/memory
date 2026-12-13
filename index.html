@@ -204,4 +204,180 @@
               Filé mignon ao molho de vinho tinto, com batatas rústicas e
               legumes grelhados.
             </p>
-            <div
+            <div class="dish-details">
+              <span>Prato principal</span>
+              <span class="dish-price">R$ 98</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-dish">
+          <img
+            src="./src/assets/imagens/vermelhas.jpeg"
+            alt="Crescendo Vermelho"
+            loading="lazy"
+          />
+          <div class="dish-body">
+            <span>3º MOVIMENTO · SOBREMESA</span>
+            <h3>Crescendo Vermelho</h3>
+            <p>
+              Cheesecake cremoso com calda de frutas vermelhas e folhas de
+              hortelã.
+            </p>
+            <div class="dish-details">
+              <span>Encerramento</span>
+              <span class="dish-price">R$ 36</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------- SECTION RESERVAS ----------- -->
+    <section id="reservas" class="section-reservation">
+      <div class="reservation-container">
+        <div class="reservation-content">
+          <span>RESERVAS</span>
+          <h2>Reserve sua mesa</h2>
+          <p>
+            Garanta uma noite de sabor e música. Reserve com antecedência e viva
+            uma experiência inesquecível no Memory.
+          </p>
+
+          <div class="live-music">
+            <h3>NOITES DE MÚSICA AO VIVO</h3>
+            <ul>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span>Quinta · Quarteto de cordas</span>
+              </li>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span>Sexta · Piano e jazz</span>
+              </li>
+              <li>
+                <img src="./src/assets/imagens/icon.nota.png" alt="Nota musical" loading="lazy" />
+                <span>Sábado · Violino solo</span>
+              </li>
+            </ul>
+          </div>
+
+          <span class="reservation-note">
+            Reservas confirmadas por e-mail. Tolerância de 15 minutos. Para
+            grupos acima de 8 pessoas, fale conosco.
+          </span>
+        </div>
+
+        <form class="reservation-form">
+          <div class="form-field">
+            <label for="nome">NOME COMPLETO</label>
+            <input type="text" id="nome" placeholder="Seu nome completo" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">E-MAIL</label>
+              <input type="email" id="email" placeholder="voce@exemplo.com.br" required />
+            </div>
+            <div class="form-field">
+              <label for="telefone">TELEFONE</label>
+              <input type="tel" id="telefone" placeholder="(11) 99999-9999" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="data">DATA</label>
+              <div class="input-date-wrapper">
+                <input type="date" id="data" required />
+                <img src="./src/assets/imagens/icon.calendario.png" alt="Calendário" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="horario">HORÁRIO</label>
+              <select id="horario">
+                <option value="18:30">18:30</option>
+                <option value="19:30">19:30</option>
+                <option value="20:30">20:30</option>
+                <option value="21:30">21:30</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="pessoas">NÚMERO DE PESSOAS</label>
+              <select id="pessoas">
+                <option value="2">2 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="6">6 pessoas</option>
+                <option value="8">8 pessoas</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="observacoes">OBSERVAÇÕES</label>
+            <input
+              type="text"
+              id="observacoes"
+              placeholder="Restrições alimentares, ocasiões especiais ou preferência de mesa..."
+            />
+          </div>
+
+          <button type="submit" class="btnSubmit">Confirmar reserva</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ----------- FOOTER ----------- -->
+    <footer id="contato">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <span class="logo">Memory</span>
+          <p>Alta gastronomia inspirada na música clássica.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Navegue</h2>
+          <nav>
+            <ul class="footer-navigation-itens">
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#cardapio">Cardápio</a></li>
+              <li><a href="#reservas">Reservas</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Contato & Horários</h2>
+          <ul class="footer-navigation-itens">
+            <li>Rua das Melodias, 123 – São Paulo, SP</li>
+            <li>(11) 4000-1234</li>
+            <li>contato@memoryrestaurante.com.br</li>
+            <li class="text-highlight">Ter a Dom, 18h às 23h</li>
+          </ul>
+        </div>
+
+        <div class="footer-navigation">
+          <h2>Redes Sociais</h2>
+          <div class="footer-socials">
+            <a href="">
+              <img src="./src/assets/imagens/icon.insta.png" alt="Instagram" />
+            </a>
+            <a href="">
+              <img src="./src/assets/imagens/icon.face.png" alt="Facebook" />
+            </a>
+            <a href="">
+              <img src="./src/assets/imagens/icon.message.png" alt="WhatsApp" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Memory Restaurante. Todos os direitos reservados.</span>
+        <span>Desenvolvido por Nohana</span>
+        <a href="#inicio">Voltar ao topo &uarr;</a>
+      </div>
+    </footer>
+  </body>
+</html>
