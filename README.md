@@ -192,7 +192,7 @@ Não é necessário instalar nada: o projeto é 100% estático.
 git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
 
 # 2. Entre na pasta
-cd 
+cd https://github.com/nohanaassis-ui/memory.git
 
 # 3. Abra o index.html no navegador
 ```
