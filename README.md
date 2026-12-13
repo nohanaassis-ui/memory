@@ -61,8 +61,8 @@ Este projeto foi desenvolvido como atividade acadêmica com o objetivo de **cons
 | :---: | :---: |
 | ![Reservas](./docs/reservas.png) | ![Rodapé](./docs/rodape.png) |
 
-**Site publicado:** `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
-**Protótipo no Figma:** `COLE-AQUI-O-LINK-DO-FIGMA`
+**Site publicado:** `https://nohanaassis-ui.github.io/memory/`
+**Protótipo no Figma:** `https://www.figma.com/design/h3HGNsCYDfGrkHnrNzycEq/Memory---Landing-Page?node-id=2001-2&t=KMkz9q5wgtPXu83G-1`
 
 ---
 
