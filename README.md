@@ -21,6 +21,7 @@ Landing page de um restaurante de alta gastronomia inspirado na música clássic
 - [Sobre o projeto](#sobre-o-projeto)
 - [Preview](#preview)
 - [Conceito e identidade](#conceito-e-identidade)
+- [Planejamento no Figma](#planejamento-no-figma)
 - [Seções da página](#seções-da-página)
 - [Design system](#design-system)
 - [Tecnologias](#tecnologias)
@@ -51,7 +52,6 @@ Este projeto foi desenvolvido como atividade acadêmica com o objetivo de **cons
 
 ## Preview
 
-
 | Hero | Cardápio |
 | :---: | :---: |
 | ![Hero](./docs/hero.png) | ![Cardápio](./docs/cardapio.png) |
@@ -60,8 +60,8 @@ Este projeto foi desenvolvido como atividade acadêmica com o objetivo de **cons
 | :---: | :---: |
 | ![Reservas](./docs/reservas.png) | ![Rodapé](./docs/rodape.png) |
 
-**Site publicado:** `https://nohanaassis-ui.github.io/memory/`
-**Protótipo no Figma:** `https://www.figma.com/design/h3HGNsCYDfGrkHnrNzycEq/Memory---Landing-Page?node-id=2001-2&t=KMkz9q5wgtPXu83G-1`
+**Site publicado:** [nohanaassis-ui.github.io/memory](https://nohanaassis-ui.github.io/memory/)
+**Protótipo no Figma:** [Abrir no Figma](https://www.figma.com/design/h3HGNsCYDfGrkHnrNzycEq/Memory---Landing-Page?node-id=2001-2&t=KMkz9q5wgtPXu83G-1)
 
 ---
 
@@ -79,6 +79,18 @@ A identidade do Memory gira em torno de uma ideia: **uma refeição é uma compo
 | **Crescendo Vermelho** | Encerramento com frutas vermelhas |
 
 O clima visual foi pensado para lembrar uma casa de concerto: fundo preto, detalhes em dourado, tipografia serifada elegante, bordas finas e muito espaço negativo.
+
+---
+
+## Planejamento no Figma
+
+Antes de escrever o código, o projeto foi planejado em três etapas no Figma:
+
+1. **Style Guide:** cores, tipografia, componentes e espaçamentos, que deram origem às variáveis do `global.css`.
+2. **Wireframe:** estrutura da página em baixa fidelidade, montada sobre o grid de 12 colunas.
+3. **Protótipo de Alta Fidelidade:** o layout final, usado como referência para a implementação.
+
+![Wireframe](./docs/wireframe.png)
 
 ---
 
@@ -153,8 +165,9 @@ Escala de títulos: **h1 72px · h2 40px · h3 28px · h4 24px**, com hierarquia
 ## Estrutura do projeto
 
 ```text
-memory-restaurante/
+memory/
 ├── index.html
+├── docs/                         # Prints e wireframe usados no README
 └── src/
     ├── assets/
     │   └── imagens/
@@ -188,10 +201,10 @@ Não é necessário instalar nada: o projeto é 100% estático.
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com/nohanaassis-ui/memory.git
 
-# 2. Entre na pasta
-cd https://github.com/nohanaassis-ui/memory.git
+# 2. Entre na pasta do projeto
+cd memory
 
 # 3. Abra o index.html no navegador
 ```
